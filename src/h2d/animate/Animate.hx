@@ -29,11 +29,6 @@ class Animate extends Drawable
 		this.library = library;
 	}
 
-	@:deprecated("Use addAnimByFrameLabel() instead!")
-	inline public function addAnimByFramelabel(animName:String, labelName:String, speed:Float = 1.0, indices:Null<Array<Int>> = null, looped:Bool = false):Null<Animation> {
-		return addAnimByFrameLabel(animName, labelName, speed, indices, looped);
-	}
-
 	inline public function addAnimByFrameLabel(animName:String, labelName:String, speed:Float = 1.0, indices:Null<Array<Int>> = null, looped:Bool = false):Null<Animation>
 	{
 		return addAnim(animName, library?.getAnimByFrameLabel(labelName, speed, indices, looped));
